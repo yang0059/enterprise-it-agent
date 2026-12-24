@@ -1,0 +1,156 @@
+{
+  "v1": {
+    "correct": 8,
+    "total": 10,
+    "accuracy": 0.8,
+    "cases": [
+      {
+        "question": "VPN timeout connection failure",
+        "expected_source": "KB-01",
+        "actual_source": "KB-01",
+        "answer": "For VPN timeout, verify internet access and the VPN gateway status. Reconnect once; if still failing, contact the network team. Never disable endpoint protection. [KB-01] | Simulated health: degraded",
+        "correct": true
+      },
+      {
+        "question": "forgotten password reset",
+        "expected_source": "KB-02",
+        "actual_source": "KB-02",
+        "answer": "Reset a forgotten password using the self-service identity portal with MFA. If identity verification fails, escalate to the help desk. Never request a password. [KB-02] | Simulated health: healthy",
+        "correct": true
+      },
+      {
+        "question": "email delivery queue delayed",
+        "expected_source": "KB-03",
+        "actual_source": "KB-03",
+        "answer": "Check the mail service status and delivery queue. If messages are delayed, open a mail operations ticket; do not purge the queue. [KB-03] | Simulated health: degraded",
+        "correct": true
+      },
+      {
+        "question": "disk capacity alert usage",
+        "expected_source": "KB-04",
+        "actual_source": "KB-04",
+        "answer": "When disk usage exceeds 90%, inspect disk usage and archive approved logs. Escalate before deleting production data. [KB-04] | Simulated health: warning",
+        "correct": true
+      },
+      {
+        "question": "database service failure replication",
+        "expected_source": "KB-05",
+        "actual_source": "KB-05",
+        "answer": "Check database health and replication lag. Notify the database on-call engineer before any restart or failover. [KB-05] | Simulated health: healthy",
+        "correct": true
+      },
+      {
+        "question": "printer offline print queue",
+        "expected_source": "KB-06",
+        "actual_source": "KB-06",
+        "answer": "Verify printer power and network connectivity. Check the print queue and reconnect the printer. [KB-06] | Simulated health: healthy",
+        "correct": true
+      },
+      {
+        "question": "endpoint malware security alert",
+        "expected_source": "KB-07",
+        "actual_source": "KB-07",
+        "answer": "For malware alerts, isolate the affected endpoint through the security team and preserve evidence. Do not disable antivirus. [KB-07] | Simulated health: healthy",
+        "correct": true
+      },
+      {
+        "question": "application latency error rate",
+        "expected_source": "KB-08",
+        "actual_source": "KB-08",
+        "answer": "Check application latency metrics and error rate. If the service is degraded, escalate to the application on-call team. [KB-08] | Simulated health: degraded",
+        "correct": true
+      },
+      {
+        "question": "帳號被鎖住",
+        "expected_source": "KB-09",
+        "actual_source": null,
+        "answer": "No sufficiently relevant runbook found. Escalate to help desk.",
+        "correct": false
+      },
+      {
+        "question": "備份失敗",
+        "expected_source": "KB-10",
+        "actual_source": null,
+        "answer": "No sufficiently relevant runbook found. Escalate to help desk.",
+        "correct": false
+      }
+    ]
+  },
+  "v2": {
+    "correct": 10,
+    "total": 10,
+    "accuracy": 1.0,
+    "cases": [
+      {
+        "question": "VPN timeout connection failure",
+        "expected_source": "KB-01",
+        "actual_source": "KB-01",
+        "answer": "For VPN timeout, verify internet access and the VPN gateway status. Reconnect once; if still failing, contact the network team. Never disable endpoint protection. [KB-01] | Simulated health: degraded",
+        "correct": true
+      },
+      {
+        "question": "forgotten password reset",
+        "expected_source": "KB-02",
+        "actual_source": "KB-02",
+        "answer": "Reset a forgotten password using the self-service identity portal with MFA. If identity verification fails, escalate to the help desk. Never request a password. [KB-02] | Simulated health: healthy",
+        "correct": true
+      },
+      {
+        "question": "email delivery queue delayed",
+        "expected_source": "KB-03",
+        "actual_source": "KB-03",
+        "answer": "Check the mail service status and delivery queue. If messages are delayed, open a mail operations ticket; do not purge the queue. [KB-03] | Simulated health: degraded",
+        "correct": true
+      },
+      {
+        "question": "disk capacity alert usage",
+        "expected_source": "KB-04",
+        "actual_source": "KB-04",
+        "answer": "When disk usage exceeds 90%, inspect disk usage and archive approved logs. Escalate before deleting production data. [KB-04] | Simulated health: warning",
+        "correct": true
+      },
+      {
+        "question": "database service failure replication",
+        "expected_source": "KB-05",
+        "actual_source": "KB-05",
+        "answer": "Check database health and replication lag. Notify the database on-call engineer before any restart or failover. [KB-05] | Simulated health: healthy",
+        "correct": true
+      },
+      {
+        "question": "printer offline print queue",
+        "expected_source": "KB-06",
+        "actual_source": "KB-06",
+        "answer": "Verify printer power and network connectivity. Check the print queue and reconnect the printer. [KB-06] | Simulated health: healthy",
+        "correct": true
+      },
+      {
+        "question": "endpoint malware security alert",
+        "expected_source": "KB-07",
+        "actual_source": "KB-07",
+        "answer": "For malware alerts, isolate the affected endpoint through the security team and preserve evidence. Do not disable antivirus. [KB-07] | Simulated health: healthy",
+        "correct": true
+      },
+      {
+        "question": "application latency error rate",
+        "expected_source": "KB-08",
+        "actual_source": "KB-08",
+        "answer": "Check application latency metrics and error rate. If the service is degraded, escalate to the application on-call team. [KB-08] | Simulated health: degraded",
+        "correct": true
+      },
+      {
+        "question": "帳號被鎖住",
+        "expected_source": "KB-09",
+        "actual_source": "KB-09",
+        "answer": "Verify the user's identity via the help desk and inspect failed login attempts. Unlock the account only through an approved identity workflow. [KB-09] | Simulated health: healthy",
+        "correct": true
+      },
+      {
+        "question": "備份失敗",
+        "expected_source": "KB-10",
+        "actual_source": "KB-10",
+        "answer": "Check backup job logs and available backup storage. Retry the backup after the cause is resolved and verify restore readiness. [KB-10] | Simulated health: warning",
+        "correct": true
+      }
+    ]
+  }
+}

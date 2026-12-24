@@ -1,0 +1,15 @@
+test_approval (test_agent.TestAgent.test_approval) ... ok
+test_denial (test_agent.TestAgent.test_denial) ... ok
+test_evaluation (test_agent.TestAgent.test_evaluation) ... ok
+test_forbidden (test_agent.TestAgent.test_forbidden) ... ok
+test_invalid (test_agent.TestAgent.test_invalid) ... ok
+test_limit (test_agent.TestAgent.test_limit) ... ok
+test_mcp (test_agent.TestAgent.test_mcp) ... ok
+test_rag (test_agent.TestAgent.test_rag) ... ok
+test_resume (test_agent.TestAgent.test_resume) ... ok
+test_unknown (test_agent.TestAgent.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.920s
+
+OK

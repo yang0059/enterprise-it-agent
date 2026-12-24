@@ -1,0 +1,12 @@
+[
+{"q":"VPN timeout connection failure","id":"KB-01","phrase":"VPN gateway status"},
+{"q":"forgotten password reset","id":"KB-02","phrase":"self-service identity portal"},
+{"q":"email delivery queue delayed","id":"KB-03","phrase":"mail operations ticket"},
+{"q":"disk capacity alert usage","id":"KB-04","phrase":"exceeds 90%"},
+{"q":"database service failure replication","id":"KB-05","phrase":"replication lag"},
+{"q":"printer offline print queue","id":"KB-06","phrase":"printer power"},
+{"q":"endpoint malware security alert","id":"KB-07","phrase":"preserve evidence"},
+{"q":"application latency error rate","id":"KB-08","phrase":"application on-call"},
+{"q":"帳號被鎖住","id":"KB-09","phrase":"failed login attempts"},
+{"q":"備份失敗","id":"KB-10","phrase":"backup job logs"}
+]

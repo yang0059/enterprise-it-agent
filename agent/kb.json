@@ -1,0 +1,12 @@
+[
+{"id":"KB-01","title":"VPN connection failure","text":"For VPN timeout, verify internet access and the VPN gateway status. Reconnect once; if still failing, contact the network team. Never disable endpoint protection.","service":"vpn"},
+{"id":"KB-02","title":"Password reset","text":"Reset a forgotten password using the self-service identity portal with MFA. If identity verification fails, escalate to the help desk. Never request a password.","service":"identity"},
+{"id":"KB-03","title":"Email delivery queue","text":"Check the mail service status and delivery queue. If messages are delayed, open a mail operations ticket; do not purge the queue.","service":"mail"},
+{"id":"KB-04","title":"Disk capacity alert","text":"When disk usage exceeds 90%, inspect disk usage and archive approved logs. Escalate before deleting production data.","service":"storage"},
+{"id":"KB-05","title":"Database service failure","text":"Check database health and replication lag. Notify the database on-call engineer before any restart or failover.","service":"database"},
+{"id":"KB-06","title":"Printer offline","text":"Verify printer power and network connectivity. Check the print queue and reconnect the printer.","service":"print"},
+{"id":"KB-07","title":"Endpoint security alert","text":"For malware alerts, isolate the affected endpoint through the security team and preserve evidence. Do not disable antivirus.","service":"security"},
+{"id":"KB-08","title":"Application latency","text":"Check application latency metrics and error rate. If the service is degraded, escalate to the application on-call team.","service":"app"},
+{"id":"KB-09","title":"Account lockout","text":"Verify the user's identity via the help desk and inspect failed login attempts. Unlock the account only through an approved identity workflow.","service":"identity"},
+{"id":"KB-10","title":"Backup failure","text":"Check backup job logs and available backup storage. Retry the backup after the cause is resolved and verify restore readiness.","service":"backup"}
+]
